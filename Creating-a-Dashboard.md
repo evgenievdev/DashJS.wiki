@@ -6,22 +6,25 @@ To create a dashboard, create a new instance of **DashJS.Dash()**
 
 **The function returns all the methods necessary to create _clusters_, _layers_ and _elements_**. They are as follows:
 
+
 **Dash.New**
+
     .Cluster( Properties )
     .Layer( ClusterReference , LayerName )
     .Element( ClusterReference , LayerReference , ElementName , ElementType , Properties , ExportCustomMethods )
 
 **Dash.Remove**
+
     .Cluster( ClusterReference )
     .Layer( ClusterReference , LayerReference )
     .Element( ClusterReference , LayerReference , ElementReference )
 
 **Dash.Set**
-    .Cluster
-        .Class( ClusterReference , ClassName )
-    .Element
-        .Property( ClusterReference , LayerReference , ElementReference , Property , NewValue )
+
+    .Cluster( ClusterReference , ClassName )
+    .Element( ClusterReference , LayerReference , ElementReference , Property , NewValue )
 
 **Dash.Export**
+
     .Cluster()
     .Layer()
