@@ -1,6 +1,8 @@
 To create a dashboard, create a new instance of **DashJS.Dash()** 
 
-`var Dash = new DashJS.Dash( Container );`
+```javascript
+var Dash = new DashJS.Dash( Container );
+```
 
 **Container** - _string_ - the ID of the html element which will be used as a wrapper for the dashboard. Container may also be left _undefined_, the function will create a container div automatically and append it to **document.body**
 
