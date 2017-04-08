@@ -1,4 +1,4 @@
-To create a dashboard, create a new instance of **DashJS.Dash()** 
+### To create a dashboard, create a new instance of **DashJS.Dash()** 
 
 ```javascript
 var Dash = new DashJS.Dash( Container );
@@ -10,26 +10,26 @@ var Dash = new DashJS.Dash( Container );
 
 
 **Dash.New**
-
-    .Cluster( Properties )
-    .Layer( ClusterReference , LayerName )
-    .Element( ClusterReference , LayerReference , ElementName , ElementType , Properties , ExportCustomMethods )
-
+```javascript
+.Cluster( Properties ) // i.e.: Dash.New.Cluster( Properties )
+.Layer( ClusterReference , LayerName )
+.Element( ClusterReference , LayerReference , ElementName , ElementType , Properties , ExportCustomMethods )
+```
 **Dash.Remove**
-
-    .Cluster( ClusterReference )
-    .Layer( ClusterReference , LayerReference )
-    .Element( ClusterReference , LayerReference , ElementReference )
-
+```javascript
+.Cluster( ClusterReference )
+.Layer( ClusterReference , LayerReference )
+.Element( ClusterReference , LayerReference , ElementReference )
+```
 **Dash.Set**
-
-    .Cluster( ClusterReference , ClassName )
-    .Element( ClusterReference , LayerReference , ElementReference , Property , NewValue )
-
+```javascript
+.Cluster( ClusterReference , ClassName )
+.Element( ClusterReference , LayerReference , ElementReference , Property , NewValue )
+```
 **Dash.Export**
+```javascript
+.Cluster()
+.Layer()
+```
 
-    .Cluster()
-    .Layer()
-
-
-After your new Dashboard instance has been created, continue by **[Creating a Cluster](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Cluster)**
+### After your new Dashboard instance has been created, continue by **[Creating a Cluster](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Cluster)**
