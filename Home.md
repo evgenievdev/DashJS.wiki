@@ -20,4 +20,4 @@ If you are using the **developer** version, you must load all components (_in no
 <script type="text/javascript" src="Elements.js"></script> 
 ```
 
-After loading the library, begin by **[Creating a Dashboard](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Dashboard)**.
+### After loading the library, begin by **[Creating a Dashboard](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Dashboard)**.
