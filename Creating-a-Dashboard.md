@@ -30,3 +30,6 @@ var Dash = new DashJS.Dash( Container );
 
     .Cluster()
     .Layer()
+
+
+After your new Dashboard instance has been created, continue by **[Creating a Cluster](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Cluster)**
