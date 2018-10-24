@@ -1,35 +1,26 @@
-### To create a dashboard, create a new instance of **DashJS.Dash()** 
+### To create a dashboard, create a new instance of **DashJS.dash()** 
 
 ```javascript
-var Dash = new DashJS.Dash( Container );
+var Dash = new DashJS.dash({
+  target: "#target-element"     // The target parameter can be a String or an Object referring to a element query result (e.g. document.querySelector("#target-element) OR $("#target-element"))
+});
 ```
 
-**Container** - _string_ - the ID of the html element which will be used as a wrapper for the dashboard. Container may also be left _undefined_, the function will create a container div automatically and append it to **document.body**
+The target element where the dashboard will be placed should ideally have a CSS class attached to it which defined the dimensions of the container and allows it to serve as a parent with a relative position when placing gauges inside it.
 
-**The function returns all the methods necessary to create _clusters_, _layers_ and _elements_**. They are as follows:
-
-
-**Dash.New**
-```javascript
-.Cluster( Properties ) // i.e.: Dash.New.Cluster( Properties )
-.Layer( ClusterReference , LayerName )
-.Element( ClusterReference , LayerReference , ElementName , ElementType , Properties , ExportCustomMethods )
-```
-**Dash.Remove**
-```javascript
-.Cluster( ClusterReference )
-.Layer( ClusterReference , LayerReference )
-.Element( ClusterReference , LayerReference , ElementReference )
-```
-**Dash.Set**
-```javascript
-.Cluster( ClusterReference , ClassName )
-.Element( ClusterReference , LayerReference , ElementReference , Property , NewValue )
-```
-**Dash.Export**
-```javascript
-.Cluster()
-.Layer()
+```css
+.Dashboard {	
+  width:1200px;
+  height:400px;
+  position:relative;
+}
 ```
 
-### After your new Dashboard instance has been created, continue by **[Creating a Cluster](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Cluster)**
+The dashboard container will then look something like this:
+```html
+<div id="target-element" class="Dashboard">
+<!-- Dashboard data will be inserted here -->
+</div>
+```
+
+### After your new Dashboard instance has been created, continue by **[Creating a Gauge](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Cluster)**
