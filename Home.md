@@ -2,7 +2,7 @@
 
 [1. Create a Dashboard](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Dashboard)
 
-[2. Create a Cluster](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Cluster)
+[2. Create a Gauge](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Gauge)
 
 [3. Create a Layer](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Layer)
 
