@@ -23,4 +23,4 @@ The dashboard container will then look something like this:
 </div>
 ```
 
-### After your new Dashboard instance has been created, continue by **[Creating a Gauge](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Cluster)**
+### After your new Dashboard instance has been created, continue by **[Creating a Gauge](https://github.com/evgenievdev/DashJS/wiki/Creating-a-Gauge)**
