@@ -6,7 +6,7 @@ var Dashboard = new DashJS.dash({
 });
 ```
 
-The target element where the dashboard will be placed should ideally have a CSS class attached to it which defined the dimensions of the container and allows it to serve as a parent with a relative position when placing gauges inside it.
+The target element where the dashboard will be placed should ideally have a CSS class attached to it which has defined the dimensions of the container and allows it to serve as a parent with a relative position when placing gauges inside it.
 
 ```css
 .Dashboard {	
