@@ -1,7 +1,7 @@
 ### To create a dashboard, create a new instance of **DashJS.dash()** 
 
 ```javascript
-var Dash = new DashJS.dash({
+var Dashboard = new DashJS.dash({
   target: "#target-element"     // The target parameter can be a String or an Object referring to a element query result (e.g. document.querySelector("#target-element) OR $("#target-element"))
 });
 ```
